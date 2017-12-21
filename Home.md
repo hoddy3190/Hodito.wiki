@@ -10,6 +10,7 @@ This is my memo written that I want to implement the following functions in the 
 + in creating a new note / folder, appear it at top of the list
 + in creating a new note, focus on the new note and change to edit mode automatically
 + enable tab key in editting notes
++ search function in notes
 
 bug
 + disable saving a folder name as 'no name(=no strings)' 
